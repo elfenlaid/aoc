@@ -1,0 +1,85 @@
+<!-- livebook:{"file_entries":[{"file":{"file_system_id":"local","file_system_type":"local","path":"/Users/elfenlaid/Code/aoc/2026/day01/input.txt"},"name":"input.txt","type":"file"}]} -->
+
+# Day 01
+
+```elixir
+Mix.install([
+  {:kino, "~> 0.19.0"}
+])
+```
+
+## Section
+
+```elixir
+input = """
+57
+57
+55
+57
+76
+78
+57
+45
+43
+78
+43
+76
+43
+78
+57
+45
+57
+76
+43
+43
+76
+"""
+```
+
+```elixir
+content =
+  Kino.FS.file_path("input.txt")
+  |> File.read!()
+```
+
+```elixir
+defmodule Part1 do
+  def run(input) when is_binary(input) do
+    input
+    |> String.split()
+    |> Enum.map(&String.to_integer/1)
+    |> Enum.frequencies()
+    |> Enum.to_list()
+    |> Enum.sort_by(&elem(&1, 1), :desc)
+    |> Enum.take(3)
+    |> Enum.product_by(&elem(&1, 0))
+  end
+end
+```
+
+```elixir
+186276 = Part1.run(input)
+114404778 = Part1.run(content)
+```
+
+```elixir
+defmodule Part2 do
+  def run(input) when is_binary(input) do
+    input
+    |> String.split()
+    |> Enum.map(&String.to_integer/1)
+    |> Enum.frequencies()
+    |> Enum.to_list()
+    |> Enum.sort_by(&elem(&1, 1), :asc)
+    |> Enum.take(3)
+    |> Enum.product_by(&elem(&1, 0))
+  end
+end
+```
+
+```elixir
+193050 = Part2.run(input)
+301848182 = Part2.run(content)
+```
+
+<!-- livebook:{"offset":1183,"stamp":{"token":"XCP.UJmWM7X7NbwBZR_oj4P0T5oa_aZBNnyxP_93p18HTYaQuUqs4l4c-GWt8V__KmznfXrI7GnI5RrbedYhGZuSOIWplqo9kcGwKwY9qw","version":2}} -->
