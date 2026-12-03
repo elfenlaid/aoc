@@ -1,4 +1,4 @@
-<!-- livebook:{"file_entries":[{"file":{"file_system_id":"local","file_system_type":"local","path":"/Users/elfenlaid/Code/aoc/2026/day01/input.txt"},"name":"input.txt","type":"file"}]} -->
+<!-- livebook:{"file_entries":[{"name":"input.txt","type":"attachment"}]} -->
 
 # Day 01
 
@@ -81,5 +81,3 @@ end
 193050 = Part2.run(input)
 301848182 = Part2.run(content)
 ```
-
-<!-- livebook:{"offset":1183,"stamp":{"token":"XCP.UJmWM7X7NbwBZR_oj4P0T5oa_aZBNnyxP_93p18HTYaQuUqs4l4c-GWt8V__KmznfXrI7GnI5RrbedYhGZuSOIWplqo9kcGwKwY9qw","version":2}} -->
